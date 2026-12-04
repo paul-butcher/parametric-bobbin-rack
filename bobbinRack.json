@@ -1,0 +1,58 @@
+{
+    "parameterSets": {
+        "least material my box": {
+            "bobbinThickness": "1.5",
+            "bobbinWidth": "41",
+            "bulge": "6",
+            "extraSpace": "0.5",
+            "rackDepth": "15",
+            "rackHeight": "179",
+            "rackWidth": "212",
+            "slotDepth": "3",
+            "slotExtraDepth": "0.1",
+            "sparse": "true",
+            "wallThickness": "0.75"
+        },
+        "design default values": {
+            "bobbinThickness": "1.5",
+            "bobbinWidth": "41",
+            "bulge": "6",
+            "extraSpace": "0.5",
+            "rackDepth": "15",
+            "rackHeight": "220",
+            "rackWidth": "220",
+            "slotDepth": "3",
+            "slotExtraDepth": "0.1",
+            "sparse": "true",
+            "wallThickness": "0.75"
+        },
+        "2x1": {
+            "bobbinThickness": "1.5",
+            "bobbinWidth": "41",
+            "bulge": "6",
+            "extraSpace": "0.5",
+            "rackDepth": "15",
+            "rackHeight": "38",
+            "rackWidth": "46",
+            "slotDepth": "3",
+            "slotExtraDepth": "0.1",
+            "sparse": "true",
+            "wallThickness": "0.75"
+        },
+        "1x4": {
+            "bobbinThickness": "1.5",
+            "bobbinWidth": "41",
+            "bulge": "6",
+            "extraSpace": "0.5",
+            "rackDepth": "15",
+            "rackHeight": "18",
+            "rackWidth": "180",
+            "slotDepth": "3",
+            "slotExtraDepth": "0.1",
+            "sparse": "true",
+            "wallThickness": "0.75"
+        }
+    },
+    "parameterSets": "",
+    "fileFormatVersion": "1"
+}
